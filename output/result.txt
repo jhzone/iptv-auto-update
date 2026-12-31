@@ -1,5 +1,5 @@
 # 更新时间,#genre#
-2026-12-30 03:20:35,https://iptv.catvod.com/catvod?id=CCTV1%E7%BB%BC%E5%90%88&line=1
+2026-12-31 03:30:24,https://iptv.catvod.com/catvod?id=CCTV1%E7%BB%BC%E5%90%88&line=1
 
 📺央视频道,#genre#
 CCTV-1 (1080p),http://69.30.245.50/live/cctv1.m3u8
@@ -452,4 +452,8 @@ Zhejiang TV International,https://ali-m-l.cztv.com/channels/lantian/channel10/10
 黑龙江卫 (1080p),http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
 Harbin Lifestyle Channel,http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
 Beijing Satellite TV HD (2160p),http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
+Chaozhou Comprehensive Channel,http://27.41.251.17:1080/hls/503/index.m3u8
+CHC Home Theater,http://27.41.251.17:1080/hls/525/index.m3u8
+CHC Action,http://27.41.251.17:1080/hls/523/index.m3u8
+Global Travel Channel,http://120.76.248.139/live/bfgd/4200000147.m3u8
 
